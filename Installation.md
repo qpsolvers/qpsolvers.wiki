@@ -1,12 +1,10 @@
-# Simple installation
-
 The simplest way to install this module is:
 ```
 pip install qpsolvers
 ```
 You can add the ``--user`` parameter for a user-only installation.
 
-# Advanced installation
+# Advanced cases
 
 ## Virtualenv
 
