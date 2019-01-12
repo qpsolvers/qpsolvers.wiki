@@ -4,11 +4,11 @@ pip install qpsolvers
 ```
 You can add the ``--user`` parameter for a user-only installation.
 
-# Advanced cases
+## Advanced cases
 
-## Virtualenv
+### Virtualenv
 
-The following instructions can be applied for use with [Virtualenv](https://virtualenv.pypa.io):
+For [Virtualenv](https://virtualenv.pypa.io), you can use the following instructions:
 
 ```
 virtualenv -p /usr/bin/python2.7 qpsolvers_env
