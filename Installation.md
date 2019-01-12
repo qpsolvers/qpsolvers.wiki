@@ -8,7 +8,7 @@ You can add the ``--user`` parameter for a user-only installation.
 
 ### Virtualenv
 
-For [Virtualenv](https://virtualenv.pypa.io), you can use the following instructions:
+To create an isolated environment using [Virtualenv](https://virtualenv.pypa.io), you can do:
 
 ```
 virtualenv -p /usr/bin/python2.7 qpsolvers_env
