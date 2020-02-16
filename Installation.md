@@ -4,6 +4,12 @@ pip install qpsolvers
 ```
 You can add the ``--user`` parameter for a user-only installation.
 
+## Installing solvers
+
+### qpOASES
+
+Check out the [official qpOASES installation page](https://projects.coin-or.org/qpOASES/wiki/QpoasesInstallation) for instructions. You might run into errors at the ``make python`` step. If so, you can check out qpOASES from [this fork](https://github.com/stephane-caron/qpOASES), or check out its 4–5 last commits to see how to cope with these issues.
+
 ## Advanced cases
 
 ### Virtualenv
